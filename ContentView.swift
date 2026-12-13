@@ -23,6 +23,10 @@ struct ContentView: View {
     enum CopyFlash { case masked, raw }
     enum DetailTab: Hashable { case env, commands, logs, encoder, tokens }
 
+    init(initialTab: DetailTab = .env) {
+        _detailTab = State(initialValue: initialTab)
+    }
+
     var body: some View {
         NavigationSplitView {
             sidebar

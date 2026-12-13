@@ -94,6 +94,12 @@ struct UrlEncoderView: View {
 
     enum CopyTarget: Equatable { case url, password }
 
+    init(envMap: [String: String], initialURL: String = "") {
+        self.envMap = envMap
+        _urlInput = State(initialValue: initialURL)
+        _urlResult = State(initialValue: initialURL.isEmpty ? nil : UrlEncoder.encodeUrl(initialURL).result)
+    }
+
     // Keys in the project that look like connection URLs
     private var urlKeys: [(key: String, value: String)] {
         envMap

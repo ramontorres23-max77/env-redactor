@@ -29,6 +29,15 @@ final class ProjectStore: ObservableObject {
         load()
     }
 
+    /// In-memory store for previews and screenshots: never touches the disk or the Keychain.
+    init(preview projects: [Project]) {
+        self.url = FileManager.default.temporaryDirectory.appendingPathComponent("envredactor-preview.enc")
+        self.legacyURL = url
+        self.projects = projects
+        self.selectedID = projects.first?.id
+        self.loadError = nil
+    }
+
     var fileURL: URL { url }
 
     var selected: Project? {

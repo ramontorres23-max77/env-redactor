@@ -10,6 +10,11 @@ struct MergeTemplateSheet: View {
     @State private var appendMissing: Bool = true
     @State private var promptCopied: Bool = false
 
+    init(projectID: UUID, initialTemplate: String = "") {
+        self.projectID = projectID
+        _templateText = State(initialValue: initialTemplate)
+    }
+
     private var project: Project? {
         store.projects.first(where: { $0.id == projectID })
     }
