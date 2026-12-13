@@ -21,6 +21,16 @@ Pasting a `.env` into a chat, a ticket or an AI assistant leaks every secret in 
 
 No account, no cloud, no network access. Your data never leaves your Mac.
 
+## ⭐ The feature I use most
+
+> **Mask the env and send it safely to AI agents and LLMs.**
+>
+> This is what I built Env Redactor for. Before deploying, I copy the masked env (`⇧⌘C`) and paste it into Claude, ChatGPT or a coding agent and ask: *"Is this structure right? Is anything missing or left over?"*
+>
+> The assistant sees every KEY, the comments and the harmless values (`PORT`, `NODE_ENV`, URLs), so it can spot a missing variable, a duplicate, a typo in a key name or a leftover from an old setup — **without ever seeing a real secret**. Credentials inside URLs are masked too, so `DATABASE_URL` keeps its shape (`postgres://user:*******@host:5432/db`) and can still be checked.
+>
+> If the assistant reorganizes the file, **Apply template** puts your real values back.
+
 ## Features
 
 ### 🗂 Projects

@@ -21,6 +21,16 @@ Pegar un `.env` en un chat, un ticket o un asistente de IA filtra todos sus secr
 
 Sin cuenta, sin nube, sin acceso a la red. Tus datos nunca salen de tu Mac.
 
+## ⭐ La función que más uso
+
+> **Ocultar el env para enviarlo con seguridad a agentes de IA y LLMs.**
+>
+> Para esto creé Env Redactor. Antes de desplegar, copio el env oculto (`⇧⌘C`), lo pego en Claude, ChatGPT o un agente de código y pregunto: *"¿La estructura es correcta? ¿Falta o sobra algo?"*
+>
+> El asistente ve todas las KEYs, los comentarios y los valores inofensivos (`PORT`, `NODE_ENV`, URLs), así que puede detectar una variable que falta, una duplicada, un error en el nombre de una clave o un resto de una configuración antigua — **sin ver nunca un secreto real**. Las credenciales dentro de URLs también se ocultan, así que `DATABASE_URL` conserva su forma (`postgres://user:*******@host:5432/db`) y se puede revisar igual.
+>
+> Si el asistente reorganiza el archivo, **Aplicar plantilla** vuelve a poner tus valores reales.
+
 ## Funciones
 
 ### 🗂 Proyectos
