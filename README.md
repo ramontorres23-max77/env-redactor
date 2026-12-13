@@ -29,6 +29,8 @@ No account, no cloud, no network access. Your data never leaves your Mac.
 >
 > The assistant sees every KEY, the comments and the harmless values (`PORT`, `NODE_ENV`, URLs), so it can spot a missing variable, a duplicate, a typo in a key name or a leftover from an old setup — **without ever seeing a real secret**. Credentials inside URLs are masked too, so `DATABASE_URL` keeps its shape (`postgres://user:*******@host:5432/db`) and can still be checked.
 >
+> 🔒 **You get a real review of your configuration without exposing any data in the conversation.** Nothing sensitive ends up in the chat history, in the provider's logs or in the agent's context.
+>
 > If the assistant reorganizes the file, **Apply template** puts your real values back.
 
 ## Features

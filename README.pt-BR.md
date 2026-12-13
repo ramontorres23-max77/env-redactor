@@ -29,6 +29,8 @@ Sem conta, sem nuvem, sem acesso à rede. Seus dados nunca saem do seu Mac.
 >
 > O assistente vê todas as KEYs, os comentários e os valores inofensivos (`PORT`, `NODE_ENV`, URLs), então consegue apontar uma variável faltando, uma duplicada, um erro de digitação no nome de uma chave ou uma sobra de configuração antiga — **sem nunca ver um segredo de verdade**. Credenciais dentro de URLs também são mascaradas, então o `DATABASE_URL` mantém o formato (`postgres://user:*******@host:5432/db`) e ainda pode ser conferido.
 >
+> 🔒 **Isso traz segurança na análise sem expor dados na conversa.** Nada sensível fica no histórico do chat, nos logs do provedor ou no contexto do agente.
+>
 > Se o assistente reorganizar o arquivo, o **Aplicar template** coloca seus valores reais de volta.
 
 ## Funcionalidades
